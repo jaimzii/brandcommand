@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #f5f5f5;
+}
+
+@theme {
+  --color-accent-50: #e8f3fa;
+  --color-accent-100: #c8e3f5;
+  --color-accent-200: #a0d0ed;
+  --color-accent-300: #78bde5;
+  --color-accent-400: #4fa8dd;
+  --color-accent-500: #2a95d5;
+  --color-accent-600: #0072b1;
+  --color-accent-700: #005a8f;
+  --color-accent-800: #00446d;
+  --color-accent-900: #002f4b;
+  --color-accent-950: #001a2a;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Planner board — drag overlay grab feedback */
+.planner-card-dragging {
+  transform: rotate(2deg) scale(1.02);
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(0, 114, 177, 0.25);
+  border-color: rgb(0 84 143 / 0.5);
+  cursor: grabbing;
+}
